@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://c76lyf0pdksov" path="res://tools/connector_dot/connector_dot.tscn" id="2_egq6e"]
 
 [node name="Level" unique_id=1251148645 instance=ExtResource("1_5jjyt")]
-next_level = "uid://ciagr7pycc8nt"
+next_level = "uid://uefg0j1hy2s2"
 
 [node name="ConnectorDot2" parent="ConnectorDotManager" parent_id_path=PackedInt32Array(236887033) index="0" unique_id=769532394 instance=ExtResource("2_egq6e")]
 position = Vector2(112, 296)
@@ -18,6 +18,3 @@ position = Vector2(216, 120)
 
 [node name="Wigwag" parent="." index="4" unique_id=1245013287 instance=ExtResource("2_cewn3")]
 position = Vector2(248, 341)
-
-[connection signal="enter_drawable_area" from="Pad" to="Pencil" method="enter_drawable_area"]
-[connection signal="exit_drawable_area" from="Pad" to="Pencil" method="exit_drawable_area"]

@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://d25c1gxdkqdyb" path="res://obstacles/monster_teeth/monster.tscn" id="3_i4iq6"]
 
 [node name="Level" unique_id=1251148645 instance=ExtResource("1_i4iq6")]
-next_level = "uid://uefg0j1hy2s2"
+next_level = "uid://c5ou62u2a6m7g"
 
 [node name="ConnectorDotManager" parent="." index="2" unique_id=236887033]
 position = Vector2(40, -40)
@@ -19,6 +19,4 @@ position = Vector2(16, 264)
 [node name="Monster" parent="." index="4" unique_id=724607335 instance=ExtResource("3_i4iq6")]
 position = Vector2(241, 340)
 
-[connection signal="enter_drawable_area" from="Pad" to="Pencil" method="enter_drawable_area"]
-[connection signal="exit_drawable_area" from="Pad" to="Pencil" method="exit_drawable_area"]
 [connection signal="started" from="ConnectorDotManager" to="Monster" method="start"]

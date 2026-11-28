@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://mlda0yfoprfr" path="res://obstacles/speech_bubble/speech_bubble.tscn" id="4_703o1"]
 
 [node name="IntroDesert" unique_id=1251148645 instance=ExtResource("1_5sled")]
-next_level = "uid://c5ou62u2a6m7g"
+next_level = "uid://ciagr7pycc8nt"
 
 [node name="ConnectorDot3" parent="ConnectorDotManager" parent_id_path=PackedInt32Array(236887033) index="0" unique_id=769532394 instance=ExtResource("2_w26ed")]
 position = Vector2(56, 120)
@@ -26,6 +26,3 @@ position = Vector2(240, 340)
 [node name="SpeechBubble" parent="." index="5" unique_id=490983717 instance=ExtResource("4_703o1")]
 position = Vector2(320, 208)
 text = "Careful!"
-
-[connection signal="enter_drawable_area" from="Pad" to="Pencil" method="enter_drawable_area"]
-[connection signal="exit_drawable_area" from="Pad" to="Pencil" method="exit_drawable_area"]
